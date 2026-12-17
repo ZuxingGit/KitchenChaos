@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7906684529891017975}
   - component: {fileID: 7906684529891017974}
   - component: {fileID: -7817038669516864850}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ClearCounter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32,7 +32,7 @@ Transform:
   m_Children:
   - {fileID: 5912061617824156298}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
 --- !u!65 &7906684529891017974
 BoxCollider:
