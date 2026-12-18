@@ -71,7 +71,11 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4589716710238282922, guid: 9a9137fa2b035d34e881701d2c178192,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5037139971756119543}
   m_SourcePrefab: {fileID: 100100000, guid: 9a9137fa2b035d34e881701d2c178192, type: 3}
 --- !u!4 &3458575395538225562 stripped
 Transform:
@@ -79,6 +83,25 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1175053542530690353}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &3458575395538225563 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4589716710238282922, guid: 9a9137fa2b035d34e881701d2c178192,
+    type: 3}
+  m_PrefabInstance: {fileID: 1175053542530690353}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5037139971756119543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3458575395538225563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7930c0eb25cfdcd478830377f087719a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  containerCounter: {fileID: 2225497749915715287}
 --- !u!1001 &2862874038572925812
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -188,8 +211,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fff140ea3b2473c49a0ae85d3186dd55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  kitchenObjectSO: {fileID: 11400000, guid: bb8364bca9afc734dae8f2a209765f34, type: 2}
   counterTopPoint: {fileID: 1241493554316965746}
+  kitchenObjectSO: {fileID: 11400000, guid: bb8364bca9afc734dae8f2a209765f34, type: 2}
 --- !u!4 &5332498857843017603 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7906684529891017975, guid: 3b89c705e3ccf94489c6915d2258012d,
