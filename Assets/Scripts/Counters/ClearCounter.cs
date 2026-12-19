@@ -27,13 +27,25 @@ public class ClearCounter : BaseCounter
             // There is a KitchenObject on counter
             if (player.HasKitchenObject())
             {
-                // Player is carrying something
+                // Player is carrying a plate
                 if (player.GetKitchenObject().TryGetPlate(out PlateKitchenObject plateKitchenObject))
                 {
-                    // Player is holding a plate
+                    // Player is holding a plate, try to add ingredient
                     if (plateKitchenObject.TryAddIngredient(GetKitchenObject().GetKitchenObjectSO()))
                     {
                         GetKitchenObject().DestroySelf();
+                    }
+                }
+                else
+                {
+                    // Player is not carrying Plate but sth else
+                    if (GetKitchenObject().TryGetPlate(out plateKitchenObject))
+                    {
+                        // Counter has a plate
+                        if (plateKitchenObject.TryAddIngredient(player.GetKitchenObject().GetKitchenObjectSO()))
+                        {
+                            player.GetKitchenObject().DestroySelf();
+                        }
                     }
                 }
             }

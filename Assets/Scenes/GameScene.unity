@@ -1491,11 +1491,7 @@ PrefabInstance:
     - {fileID: 6130191432327121351, guid: d471cab42c53e5042a52d7fcefc78df3, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7156422408126035758, guid: d471cab42c53e5042a52d7fcefc78df3,
-        type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1181070879}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d471cab42c53e5042a52d7fcefc78df3, type: 3}
 --- !u!4 &806820987 stripped
 Transform:
@@ -1965,27 +1961,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1144268213}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1181070877 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7156422408126035758, guid: d471cab42c53e5042a52d7fcefc78df3,
-    type: 3}
-  m_PrefabInstance: {fileID: 784168014}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1181070879
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1181070877}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
-  m_EffectDistance: {x: 0.04, y: -0.04}
-  m_UseGraphicAlpha: 1
 --- !u!4 &1198376819 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7504810139696181286, guid: b439e5a0ef29a1047977db5cdb543f83,
