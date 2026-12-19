@@ -1,9 +1,17 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class PlateKitchenObject : KitchenObject
 {
+    public event EventHandler<OnIngredientAddedEventArgs> OnIngredientAdded;
+    public class OnIngredientAddedEventArgs : EventArgs
+    {
+        public KitchenObjectSO kitchenObjectSO;
+    }
+
+
     [SerializeField] private List<KitchenObjectSO> validKitchenObjectList;
 
     private List<KitchenObjectSO> kitchenObjectSOList;
@@ -19,10 +27,18 @@ public class PlateKitchenObject : KitchenObject
             return false;
 
         if (kitchenObjectSOList.Contains(kitchenObjectSO)) // already have this type
+        {
             return false;
+        }
         else
+        {
             kitchenObjectSOList.Add(kitchenObjectSO);
 
-        return true;
+            OnIngredientAdded?.Invoke(this, new OnIngredientAddedEventArgs
+            {
+                kitchenObjectSO = kitchenObjectSO
+            });
+            return true;
+        }
     }
 }
