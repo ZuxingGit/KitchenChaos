@@ -610,7 +610,7 @@ PrefabInstance:
     - target: {fileID: 3129537638281925124, guid: 05e1211179845774d9c89be1457b5bdf,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.5
+      value: 7.53
       objectReference: {fileID: 0}
     - target: {fileID: 3129537638281925124, guid: 05e1211179845774d9c89be1457b5bdf,
         type: 3}
@@ -1519,7 +1519,7 @@ PrefabInstance:
     - target: {fileID: 5520338512129170428, guid: 30387bd1d995e9045ba2bdb1d3fbad57,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.5
+      value: 7.54
       objectReference: {fileID: 0}
     - target: {fileID: 5520338512129170428, guid: 30387bd1d995e9045ba2bdb1d3fbad57,
         type: 3}
@@ -2719,7 +2719,7 @@ PrefabInstance:
     - target: {fileID: 5407999806188318005, guid: d903de49968db3846a5e2fcc5c6ed2cb,
         type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7143106
+      value: 0.7100847
       objectReference: {fileID: 0}
     - target: {fileID: 5407999806188318005, guid: d903de49968db3846a5e2fcc5c6ed2cb,
         type: 3}
@@ -2729,7 +2729,7 @@ PrefabInstance:
     - target: {fileID: 5407999806188318005, guid: d903de49968db3846a5e2fcc5c6ed2cb,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.69982886
+      value: -0.7041163
       objectReference: {fileID: 0}
     - target: {fileID: 5407999806188318005, guid: d903de49968db3846a5e2fcc5c6ed2cb,
         type: 3}
@@ -2744,7 +2744,7 @@ PrefabInstance:
     - target: {fileID: 5407999806188318005, guid: d903de49968db3846a5e2fcc5c6ed2cb,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -88.827
+      value: -89.516
       objectReference: {fileID: 0}
     - target: {fileID: 5407999806188318005, guid: d903de49968db3846a5e2fcc5c6ed2cb,
         type: 3}
@@ -4039,6 +4039,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 882215540}
     m_Modifications:
+    - target: {fileID: 4157042685041732077, guid: b439e5a0ef29a1047977db5cdb543f83,
+        type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7504810139696181284, guid: b439e5a0ef29a1047977db5cdb543f83,
         type: 3}
       propertyPath: m_Name
