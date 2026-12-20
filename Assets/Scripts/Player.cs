@@ -103,6 +103,12 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
         Vector3 moveDir = new Vector3(inputVector.x, 0f, inputVector.y);
 
+        if (moveDir == Vector3.zero)
+        {
+            isWalking = false;
+            return;
+        }
+
         float playerRadius = .7f;
         float playerHeight = 2f;
         float moveDistance = moveSpeed * Time.deltaTime;
