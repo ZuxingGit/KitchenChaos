@@ -697,7 +697,15 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2404107699111182165, guid: 0ea2a5d033b3ef441b461c9bdbbfd4b2,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1392005824125942454}
+    - targetCorrespondingSourceObject: {fileID: 2404107699111182165, guid: 0ea2a5d033b3ef441b461c9bdbbfd4b2,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7488542687492767113}
   m_SourcePrefab: {fileID: 100100000, guid: 0ea2a5d033b3ef441b461c9bdbbfd4b2, type: 3}
 --- !u!224 &1618569182476897751 stripped
 RectTransform:
@@ -705,6 +713,45 @@ RectTransform:
     type: 3}
   m_PrefabInstance: {fileID: 7808403876830908592}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &5548468561406046181 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2404107699111182165, guid: 0ea2a5d033b3ef441b461c9bdbbfd4b2,
+    type: 3}
+  m_PrefabInstance: {fileID: 7808403876830908592}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1392005824125942454
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5548468561406046181}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9ec3841f5f002854ba5e2d328926a7de, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+--- !u!114 &7488542687492767113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5548468561406046181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d908364ec7bde8b40b3250438c8c9b86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stoveCounter: {fileID: 3846085707783692195}
 --- !u!1001 &8098579184427409536
 PrefabInstance:
   m_ObjectHideFlags: 0
